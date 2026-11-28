@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Deep-Earthquake Phase Section Plots (KIGAM KG and IRIS)"
+type: software
+authors:
+  - family-names: "Park"
+    given-names: "Sanghyeon"
+    alias: "박상현"
+    affiliation: "Korea University"
+repository-code: "https://github.com/delimune04/deep-earthquake-phase-sections"
+abstract: >-
+  Python scripts that download broadband waveforms of deep-focus earthquakes,
+  predict body-wave and core-reflected phase arrivals (P, PcP, S, ScS, PcS, ScP)
+  with TauP (iasp91), and draw P-aligned record sections for the KIGAM KG
+  network and IRIS stations.
+keywords:
+  - seismology
+  - deep earthquakes
+  - core-reflected phases
+  - ObsPy
+  - TauP
+license: MIT
+version: "0.1.0"
