@@ -7,6 +7,7 @@ authors:
     given-names: "Sanghyeon"
     alias: "박상현"
     affiliation: "Korea University"
+doi: "10.5281/zenodo.24620211"
 repository-code: "https://github.com/delimune04/deep-earthquake-phase-sections"
 abstract: >-
   Python scripts that download broadband waveforms of deep-focus earthquakes,

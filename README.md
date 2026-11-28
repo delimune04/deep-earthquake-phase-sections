@@ -1,5 +1,7 @@
 # Deep-Earthquake Phase Section Plots (KIGAM KG network)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24620211.svg)](https://doi.org/10.5281/zenodo.24620211)
+
 [한국어 설명은 아래](#한국어)
 
 Python scripts that download broadband waveforms of a deep-focus earthquake, predict body-wave and core-reflected phase arrivals with TauP (iasp91), and draw a record section aligned on the P arrival. The main case is the 2024-10-30 M5.9–6.0 deep event (source depth 509 km), recorded by the KIGAM `KG` network in Korea. The second script repeats the workflow for the 2013-05-24 Sea of Okhotsk deep earthquake (M8.3, 598 km).
@@ -51,6 +53,10 @@ Waveforms and metadata are not redistributed here. Download them yourself from K
 - The source depth is entered by hand rather than read from the catalogue.
 - In the Korea script, the block that builds `sensitivity_removed_stream` and `response_removed_stream` works on traces whose response was already removed, and its result is not used in the plot. It is left as it was in the original analysis.
 - A full run needs network access to KIGAM and IRIS.
+
+## Citation
+
+Cite with [`CITATION.cff`](CITATION.cff) or the Zenodo DOI [10.5281/zenodo.24620211](https://doi.org/10.5281/zenodo.24620211) (all versions).
 
 ## License
 
