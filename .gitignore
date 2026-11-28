@@ -1,0 +1,15 @@
+# 실행 결과(파형 캐시, 관측소 메타데이터, 도착시간 표)는 올리지 않는다
+output/
+waveform_cache/
+*.pkl
+*.xml
+
+# 비밀 값
+.env
+
+# 파이썬·IDE
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
